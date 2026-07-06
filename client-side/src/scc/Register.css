@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f5f7;
+}
+
+.register-page {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* LEFT SIDE */
+
+.register-left {
+    flex: 1;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(9, 30, 66, 0.95),
+            rgba(0, 82, 204, 0.92)
+        ),
+        url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1974&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px;
+
+    position: relative;
+
+    color: white;
+}
+
+.left-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.15);
+}
+
+.left-content {
+    position: relative;
+    z-index: 2;
+    max-width: 520px;
+}
+
+.left-content h1 {
+    font-size: 54px;
+    margin-bottom: 24px;
+    line-height: 1.1;
+}
+
+.left-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    opacity: 0.95;
+}
+
+.info-cards {
+    margin-top: 45px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    background: rgba(255,255,255,0.12);
+
+    border: 1px solid rgba(255,255,255,0.14);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 16px;
+
+    padding: 18px 22px;
+
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateX(6px);
+}
+
+.info-card span {
+    font-size: 28px;
+}
+
+.info-card h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.info-card p {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* RIGHT SIDE */
+
+.register-right {
+    width: 500px;
+
+    background: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+}
+
+.register-box {
+    width: 100%;
+    max-width: 380px;
+}
+
+.register-header {
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.register-logo {
+    width: 70px;
+    height: 70px;
+
+    margin: auto;
+    margin-bottom: 18px;
+
+    background: #0052cc;
+
+    border-radius: 20px;
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.register-header h2 {
+    font-size: 32px;
+    color: #172b4d;
+    margin-bottom: 10px;
+}
+
+.register-header p {
+    color: #6b778c;
+    font-size: 15px;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #172b4d;
+}
+
+.input-group input {
+    width: 100%;
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    border: 1px solid #dfe1e6;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.input-group input:focus {
+    outline: none;
+
+    border-color: #2684ff;
+
+    box-shadow: 0 0 0 3px rgba(38,132,255,0.2);
+}
+
+.password-strength {
+    margin-top: 10px;
+
+    width: 100%;
+    height: 6px;
+
+    background: #e4e6ea;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.strength-bar {
+    width: 70%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #36b37e,
+        #57d9a3
+    );
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 22px;
+
+    font-size: 14px;
+
+    color: #42526e;
+}
+
+.checkbox-group input {
+    width: 18px;
+    height: 18px;
+}
+
+.register-btn {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #0052cc;
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.register-btn:hover {
+    background: #0747a6;
+}
+
+.error-message {
+    margin-top: 18px;
+
+    background: #ffebe6;
+
+    color: #bf2600;
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+}
+
+.success-message {
+    margin-top: 18px;
+
+    background: #e3fcef;
+
+    color: #006644;
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+}
+
+.bottom-text {
+    margin-top: 28px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    color: #6b778c;
+}
+
+.bottom-text span {
+    color: #0052cc;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .register-left {
+        display: none;
+    }
+
+    .register-right {
+        width: 100%;
+    }
+}

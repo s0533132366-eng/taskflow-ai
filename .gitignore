@@ -1,0 +1,33 @@
+# --- Java / Maven (backend) ---
+demo/target/
+demo/.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# --- H2 database files ---
+data/
+demo/data/
+*.mv.db
+*.trace.db
+
+# --- Node / React (frontend) ---
+node_modules/
+client-side/dist/
+*.local
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# --- OS ---
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# --- Env / secrets ---
+.env
+.env.*
+*.log

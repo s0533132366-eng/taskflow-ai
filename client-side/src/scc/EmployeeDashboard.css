@@ -1,0 +1,717 @@
+body {
+    margin: 0;
+    background: #f4f5f7;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.employee-dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.employee-sidebar {
+    width: 260px;
+    background: #091e42;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px 20px;
+}
+
+.employee-logo {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.employee-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-link {
+    padding: 14px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.menu-link:hover,
+.menu-link.active {
+    background: rgba(255,255,255,0.12);
+}
+
+.logout-button {
+    background: #de350b;
+    border: none;
+    color: white;
+    padding: 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* MAIN */
+
+.employee-main {
+    flex: 1;
+    padding: 35px;
+}
+
+/* HEADER */
+
+.employee-header {
+    margin-bottom: 30px;
+}
+
+.employee-header h1 {
+    margin: 0;
+    color: #172b4d;
+}
+
+.employee-header p {
+    color: #6b778c;
+}
+
+/* KPI */
+
+.employee-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.employee-kpi-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.employee-kpi-card h3 {
+    color: #6b778c;
+    margin-bottom: 10px;
+}
+
+.employee-kpi-card span {
+    font-size: 38px;
+    font-weight: bold;
+    color: #0052cc;
+}
+
+/* ERROR */
+
+.employee-error {
+    background: #ffebe6;
+    color: #bf2600;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+/* TASKS */
+
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 22px;
+}
+
+.task-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    transition: 0.25s;
+}
+
+.task-card:hover {
+    transform: translateY(-4px);
+}
+
+.task-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.task-top h3 {
+    margin: 0;
+    color: #172b4d;
+}
+
+.priority-badge {
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.priority-badge.high {
+    background: #ffebe6;
+    color: #bf2600;
+}
+
+.priority-badge.medium {
+    background: #fffae6;
+    color: #ff8b00;
+}
+
+.priority-badge.low {
+    background: #e3fcef;
+    color: #006644;
+}
+
+.task-description {
+    color: #42526e;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.task-date {
+    font-size: 14px;
+    color: #6b778c;
+    margin-bottom: 22px;
+}
+
+/* ACTIONS */
+
+.task-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.task-actions select {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #dfe1e6;
+    font-size: 14px;
+}
+
+.task-actions button {
+    background: #0052cc;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 22px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 20px;
+    padding: 26px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    cursor: pointer;
+    transition: 0.25s;
+    border: 1px solid #ebecf0;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: #2684ff;
+}
+
+.project-card h3 {
+    color: #172b4d;
+    margin: 0 0 12px 0;
+    font-size: 22px;
+}
+
+.project-card p {
+    color: #6b778c;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.project-card span {
+    display: inline-block;
+    margin-top: 18px;
+    background: #deebff;
+    color: #0747a6;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.back-button {
+    background: #0052cc;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.project-title-box {
+    background: white;
+    border-radius: 20px;
+    padding: 26px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    border: 1px solid #ebecf0;
+}
+
+.project-title-box h2 {
+    margin: 0 0 10px 0;
+    color: #172b4d;
+}
+
+.project-title-box p {
+    margin: 0;
+    color: #6b778c;
+}
+
+/* EMPTY */
+
+.empty-state {
+    background: white;
+    border-radius: 20px;
+    padding: 60px;
+    text-align: center;
+    color: #6b778c;
+    font-size: 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .employee-sidebar {
+        display: none;
+    }
+
+    .employee-kpi-grid,
+    .task-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CALENDAR */
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 22px;
+}
+
+.calendar-card {
+    background: white;
+    border-radius: 20px;
+    padding: 26px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    border: 1px solid #ebecf0;
+    transition: 0.25s;
+}
+
+.calendar-card:hover {
+    transform: translateY(-4px);
+    border-color: #2684ff;
+}
+
+.calendar-date {
+    display: inline-block;
+    background: #deebff;
+    color: #0747a6;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.calendar-card h3 {
+    color: #172b4d;
+    margin: 0 0 12px 0;
+    font-size: 22px;
+}
+
+.calendar-card p {
+    color: #6b778c;
+    line-height: 1.6;
+    margin: 0 0 16px 0;
+}
+
+/* NOTIFICATIONS */
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.notification-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    border: 1px solid #ebecf0;
+    border-right: 6px solid #0052cc;
+    transition: 0.25s;
+}
+
+.notification-card:hover {
+    transform: translateY(-3px);
+}
+
+.notification-card h3 {
+    color: #172b4d;
+    margin: 0 0 8px 0;
+    font-size: 20px;
+}
+
+.notification-card p {
+    color: #6b778c;
+    margin: 0;
+}
+
+.notification-card.high {
+    border-right-color: #de350b;
+}
+
+.notification-card.done {
+    border-right-color: #36b37e;
+}
+
+/* AI ASSISTANT */
+
+.ai-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.ai-hero-card {
+    background: linear-gradient(135deg, #0052cc, #2684ff);
+    color: white;
+    border-radius: 20px;
+    padding: 34px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.ai-hero-card h2 {
+    margin: 0 0 12px 0;
+    font-size: 32px;
+}
+
+.ai-hero-card p {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+.ai-task-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    border: 1px solid #ebecf0;
+    transition: 0.25s;
+}
+
+.ai-task-card:hover {
+    transform: translateY(-4px);
+    border-color: #2684ff;
+}
+
+.ai-task-card h3 {
+    color: #172b4d;
+    margin: 0 0 12px 0;
+    font-size: 22px;
+}
+
+.ai-task-card p {
+    color: #42526e;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.ai-task-card button {
+    background: #0052cc;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* RESPONSIVE ADDITIONS */
+
+@media (max-width: 1000px) {
+    .calendar-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* CALENDAR BOARD */
+
+.calendar-page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.calendar-header-card {
+    background: white;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    border: 1px solid #ebecf0;
+}
+
+.calendar-header-card h2 {
+    margin: 0 0 8px 0;
+    color: #172b4d;
+    font-size: 30px;
+}
+
+.calendar-header-card p {
+    margin: 0;
+    color: #6b778c;
+}
+
+.calendar-board {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 14px;
+}
+
+.calendar-day {
+    min-height: 135px;
+    background: white;
+    border-radius: 18px;
+    padding: 14px;
+    border: 1px solid #ebecf0;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+}
+
+.calendar-day.has-tasks {
+    border-color: #2684ff;
+    background: #f7fbff;
+}
+
+.calendar-day-number {
+    width: 34px;
+    height: 34px;
+    border-radius: 12px;
+    background: #f4f5f7;
+    color: #172b4d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.calendar-day.has-tasks .calendar-day-number {
+    background: #0052cc;
+    color: white;
+}
+
+.calendar-day-tasks {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.calendar-task-dot {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 9px;
+    border-radius: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.calendar-task-dot.high {
+    background: #ffebe6;
+    color: #bf2600;
+}
+
+.calendar-task-dot.medium {
+    background: #fffae6;
+    color: #ff8b00;
+}
+
+.calendar-task-dot.low {
+    background: #e3fcef;
+    color: #006644;
+}
+
+.more-tasks {
+    font-size: 12px;
+    color: #0052cc;
+    font-weight: 800;
+}
+
+@media (max-width: 1000px) {
+    .calendar-board {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* EXTRA CALENDAR WOW EFFECTS */
+
+.calendar-page {
+    position: relative;
+    overflow: hidden;
+}
+
+.calendar-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(0,82,204,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,82,204,0.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+    pointer-events: none;
+}
+
+.calendar-header-card::after {
+    content: "TaskFlow Calendar";
+    position: absolute;
+    left: 34px;
+    bottom: 28px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    opacity: 0.55;
+}
+
+.calendar-board {
+    position: relative;
+    z-index: 2;
+}
+
+.calendar-day {
+    isolation: isolate;
+}
+
+.calendar-day::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 24px;
+    background: linear-gradient(
+        135deg,
+        rgba(38,132,255,0.12),
+        transparent 45%
+    );
+    opacity: 0;
+    transition: 0.25s;
+    z-index: -1;
+}
+
+.calendar-day:hover::before {
+    opacity: 1;
+}
+
+.calendar-day.has-tasks::after {
+    content: "";
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    width: 10px;
+    height: 10px;
+    background: #36b37e;
+    border-radius: 50%;
+    box-shadow: 0 0 0 6px rgba(54,179,126,0.14);
+}
+
+.calendar-task-dot {
+    box-shadow: inset 4px 0 0 rgba(255,255,255,0.7);
+}
+
+.calendar-task-dot.high {
+    background: linear-gradient(135deg, #ffebe6, #ffd2c8);
+}
+
+.calendar-task-dot.medium {
+    background: linear-gradient(135deg, #fff4d6, #ffe7a3);
+}
+
+.calendar-task-dot.low {
+    background: linear-gradient(135deg, #e3fcef, #c6f6df);
+}
+
+.more-tasks {
+    display: inline-block;
+    background: #deebff;
+    padding: 6px 10px;
+    border-radius: 999px;
+    width: fit-content;
+}
+.notification-card.deadline {
+    border-right-color: #ff8b00;
+}
+
+.notification-card.ai {
+    border-right-color: #0052cc;
+    background:
+        radial-gradient(circle at top left, rgba(38,132,255,0.08), transparent 28%),
+        white;
+}
+
+/* TASK FILTERS */
+
+.task-filters {
+    background: white;
+    border-radius: 20px;
+    padding: 22px;
+    margin-bottom: 24px;
+    display: flex;
+    gap: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    border: 1px solid #ebecf0;
+}
+
+.task-filters input,
+.task-filters select {
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #dfe1e6;
+    font-size: 15px;
+    background: #fafbfc;
+}
+
+.task-filters input {
+    flex: 1;
+}
+
+.task-filters input:focus,
+.task-filters select:focus {
+    outline: none;
+    border-color: #2684ff;
+    box-shadow: 0 0 0 3px rgba(38,132,255,0.15);
+    background: white;
+}
+
+@media (max-width: 900px) {
+    .task-filters {
+        flex-direction: column;
+    }
+}

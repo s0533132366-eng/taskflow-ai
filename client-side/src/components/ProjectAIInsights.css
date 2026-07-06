@@ -1,0 +1,254 @@
+.ai-insights {
+    background: #f8f9fb;
+    border-radius: 22px;
+    padding: 28px;
+    margin-top: 24px;
+    border: 1px solid #ebecf0;
+}
+
+.ai-header {
+    margin-bottom: 24px;
+}
+
+.ai-header h2 {
+    margin: 0;
+    color: #172b4d;
+    font-size: 30px;
+}
+
+.ai-header p {
+    margin-top: 8px;
+    color: #6b778c;
+}
+
+.ai-error {
+    background: #ffebe6;
+    color: #bf2600;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.ai-loading {
+    background: #deebff;
+    color: #0747a6;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.ai-priority-card,
+.ai-summary-card,
+.analytics-card {
+    background: white;
+    border-radius: 20px;
+    padding: 26px;
+    margin-bottom: 24px;
+    border: 1px solid #dfe1e6;
+    box-shadow: 0 6px 18px rgba(9,30,66,0.05);
+}
+
+.ai-priority-card h3,
+.ai-summary-card h3,
+.analytics-info h3 {
+    margin: 0 0 18px 0;
+    color: #172b4d;
+    font-size: 24px;
+}
+
+.ai-priority-row {
+    display: flex;
+    gap: 14px;
+}
+
+.ai-priority-row input {
+    flex: 1;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #dfe1e6;
+    font-size: 15px;
+}
+
+.ai-priority-row button {
+    background: #0052cc;
+    color: white;
+    border: none;
+    padding: 14px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.suggested-priority {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    display: inline-block;
+    font-weight: 700;
+}
+
+.suggested-priority.high {
+    background: #ffebe6;
+    color: #bf2600;
+}
+
+.suggested-priority.medium {
+    background: #fffae6;
+    color: #ff8b00;
+}
+
+.suggested-priority.low {
+    background: #e3fcef;
+    color: #006644;
+}
+
+.ai-summary-card p {
+    color: #42526e;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.priority-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.priority-box {
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+}
+
+.priority-box span {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.priority-box p {
+    margin: 6px 0 0 0;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.priority-box.high {
+    background: #ffebe6;
+    color: #bf2600;
+}
+
+.priority-box.medium {
+    background: #fffae6;
+    color: #ff8b00;
+}
+
+.priority-box.low {
+    background: #e3fcef;
+    color: #006644;
+}
+
+.risk-box {
+    background: #fff7d6;
+    border: 1px solid #f5cd47;
+    border-radius: 16px;
+    padding: 20px;
+    color: #7a5200;
+}
+
+.risk-box h4 {
+    margin: 0 0 10px 0;
+}
+
+.risk-box ul {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.risk-box li {
+    margin-bottom: 6px;
+}
+
+.analytics-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.analytics-info p {
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.analytics-info .done {
+    color: #00875a;
+}
+
+.analytics-info .progress {
+    color: #0052cc;
+}
+
+.analytics-info .todo {
+    color: #ff8b00;
+}
+
+.progress-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background:
+        conic-gradient(
+            #36b37e 0 var(--progress),
+            #ffab00 var(--progress) 70%,
+            #de350b 70% 100%
+        );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.progress-circle::before {
+    content: "";
+    width: 102px;
+    height: 102px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.progress-circle-inner {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.progress-circle-inner strong {
+    display: block;
+    color: #172b4d;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.progress-circle-inner span {
+    color: #6b778c;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .ai-priority-row,
+    .analytics-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .priority-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-circle {
+        margin: auto;
+    }
+}
